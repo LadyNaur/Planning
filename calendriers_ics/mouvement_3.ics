@@ -1,1728 +1,4895 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//Reservations Excel//Calendrier Mouvement//FR
-CALSCALE:GREGORIAN
-METHOD:PUBLISH
-X-WR-CALNAME:Reservations - Mouvement 3
-X-WR-TIMEZONE:Europe/Zurich
-BEGIN:VEVENT
-UID:fa3b4d3a0370a182a505cde6@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260828T101500
-DTEND;TZID=Europe/Zurich:20260828T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 24.08\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:a2b8d52b21515dec058fc8a4@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260828T161500
-DTEND;TZID=Europe/Zurich:20260828T171500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 24.08\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:59ad91e1840e26eb4b8314d4@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260831T100000
-DTEND;TZID=Europe/Zurich:20260831T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 31.08\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:4df87805af707d6d06e9212b@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260831T131500
-DTEND;TZID=Europe/Zurich:20260831T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 31.08\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:19373557448ea59f479ce41f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260831T160000
-DTEND;TZID=Europe/Zurich:20260831T170000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 31.08\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:8503cc92ff2e26577a34cab4@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260901T103000
-DTEND;TZID=Europe/Zurich:20260901T113000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 31.08\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:b94c01d9a971529d304b2551@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260901T133000
-DTEND;TZID=Europe/Zurich:20260901T143000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 31.08\nLigne source : 7
-END:VEVENT
-BEGIN:VEVENT
-UID:d65a2e0fe0eabca7c2e0e6f6@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260903T133000
-DTEND;TZID=Europe/Zurich:20260903T143000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 31.08\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:dbeff43d95f8faa9dc803fe5@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260904T110000
-DTEND;TZID=Europe/Zurich:20260904T120000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 31.08\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:1556a92d41b2ea9d658bec42@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260907T105000
-DTEND;TZID=Europe/Zurich:20260907T115000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:e7d9ec142086682eb0f9b340@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260907T161500
-DTEND;TZID=Europe/Zurich:20260907T171500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:de9073e9fccb26b61aa70b8a@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260908T103000
-DTEND;TZID=Europe/Zurich:20260908T113000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:c33a40bc874b6dba56834910@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260908T153000
-DTEND;TZID=Europe/Zurich:20260908T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:e245dc479cbefdcb11819542@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260909T101500
-DTEND;TZID=Europe/Zurich:20260909T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:cbde784f3e83a9e90e4377d1@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260909T120000
-DTEND;TZID=Europe/Zurich:20260909T130000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:e52a6e4fa07ea85e480b322b@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260909T153000
-DTEND;TZID=Europe/Zurich:20260909T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:27da73429e412bd754ef1c4f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260910T094500
-DTEND;TZID=Europe/Zurich:20260910T104500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:896e0a0454bde5aefbf85af4@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260910T133000
-DTEND;TZID=Europe/Zurich:20260910T143000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:51822f09ffe7056d9f511db0@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260910T163000
-DTEND;TZID=Europe/Zurich:20260910T173000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 13
-END:VEVENT
-BEGIN:VEVENT
-UID:4ef55f27e3288741a3559ea9@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260911T110000
-DTEND;TZID=Europe/Zurich:20260911T120000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:3c8e7d89cbd36e91cf2b80d1@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260911T131500
-DTEND;TZID=Europe/Zurich:20260911T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:fa4403af7d98c3d00baeb633@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260911T153000
-DTEND;TZID=Europe/Zurich:20260911T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 07.09\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:77db725d8183c3c74c76711f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260914T101500
-DTEND;TZID=Europe/Zurich:20260914T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 14.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:e8ae3012e5e4214e655dd655@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260914T124500
-DTEND;TZID=Europe/Zurich:20260914T134500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 14.09\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:a7604ca8a2a55193b232b640@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260914T151500
-DTEND;TZID=Europe/Zurich:20260914T161500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 14.09\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:f19480c2d7c3cbd208497838@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260915T100000
-DTEND;TZID=Europe/Zurich:20260915T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 14.09\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:96072ddaa541443b72613da2@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260915T131500
-DTEND;TZID=Europe/Zurich:20260915T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 14.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:2a051986b1b078077a489247@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260915T154500
-DTEND;TZID=Europe/Zurich:20260915T164500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 14.09\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:c09d573f7f4f9304efb90763@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260916T101500
-DTEND;TZID=Europe/Zurich:20260916T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 14.09\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:33e8018421f84036c9a503a5@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260916T161500
-DTEND;TZID=Europe/Zurich:20260916T171500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 14.09\nLigne source : 13
-END:VEVENT
-BEGIN:VEVENT
-UID:06912f57bf7c1042643eb801@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260917T101500
-DTEND;TZID=Europe/Zurich:20260917T111500
-SUMMARY:CONFLIT - LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : CONFLIT\nFeuille so
- urce : 14.09\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:a1e81502465f0c45c8d1ee22@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260917T110000
-DTEND;TZID=Europe/Zurich:20260917T120000
-SUMMARY:CONFLIT - LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : CONFLIT\nFeuille so
- urce : 14.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:b2ccb67efcb90922fb03bcbd@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260917T151500
-DTEND;TZID=Europe/Zurich:20260917T161500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 14.09\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:f48c727e6f697c90bfbcd6af@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260918T104500
-DTEND;TZID=Europe/Zurich:20260918T114500
-SUMMARY:CONFLIT - LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : CONFLIT\nFeuille so
- urce : 14.09\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:f38816e080037962cba560c4@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260918T113000
-DTEND;TZID=Europe/Zurich:20260918T123000
-SUMMARY:CONFLIT - LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : CONFLIT\nFeuille so
- urce : 14.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:0c8bfa161b94bbeafc0815e9@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260918T151500
-DTEND;TZID=Europe/Zurich:20260918T161500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 14.09\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:bb734e1108603b4c5f998fc3@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260922T121500
-DTEND;TZID=Europe/Zurich:20260922T131500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:04859ff048ba143c9581574b@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260922T141500
-DTEND;TZID=Europe/Zurich:20260922T151500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 7
-END:VEVENT
-BEGIN:VEVENT
-UID:133f8781041c1ac56fb37867@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260922T160000
-DTEND;TZID=Europe/Zurich:20260922T170000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 13
-END:VEVENT
-BEGIN:VEVENT
-UID:0fb3265402d4f37d1e38476c@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260923T110000
-DTEND;TZID=Europe/Zurich:20260923T120000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:15f5695e6360efedd8a06dca@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260923T131500
-DTEND;TZID=Europe/Zurich:20260923T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:0e3aef637f616bbf989380b9@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260923T171500
-DTEND;TZID=Europe/Zurich:20260923T181500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 13
-END:VEVENT
-BEGIN:VEVENT
-UID:694a5b6aacaf2081ff5586f2@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260924T131500
-DTEND;TZID=Europe/Zurich:20260924T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:23325fb52b4b7fc9710e728c@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260924T150000
-DTEND;TZID=Europe/Zurich:20260924T160000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:b4b97f69b8417fe55596be68@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260925T110000
-DTEND;TZID=Europe/Zurich:20260925T120000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:c554a0bbff01b328cf642bf8@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260925T131500
-DTEND;TZID=Europe/Zurich:20260925T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:b4cfaa208eafeac4182f0665@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260925T154500
-DTEND;TZID=Europe/Zurich:20260925T164500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 21.09\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:00ae90ab4cb8e871cc63b25c@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260928T111500
-DTEND;TZID=Europe/Zurich:20260928T121500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:2bd45d80f7932d9eb6ca9f9a@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260928T123000
-DTEND;TZID=Europe/Zurich:20260928T133000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:a2798a253abcc41301e60fae@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260928T162000
-DTEND;TZID=Europe/Zurich:20260928T172000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 13
-END:VEVENT
-BEGIN:VEVENT
-UID:4e65193f2fa6548037fe012c@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260929T102000
-DTEND;TZID=Europe/Zurich:20260929T112000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:26381b9706ddfd2b177f485e@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260929T121500
-DTEND;TZID=Europe/Zurich:20260929T131500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:abbea3e778195cec752b3167@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260929T151500
-DTEND;TZID=Europe/Zurich:20260929T161500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:f07817355003570b331c8dbc@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260930T111000
-DTEND;TZID=Europe/Zurich:20260930T121000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:df9e75f82ab03948fc9fdbac@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260930T131000
-DTEND;TZID=Europe/Zurich:20260930T141000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:c73b86e9f008a35a2689e2f2@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20260930T161000
-DTEND;TZID=Europe/Zurich:20260930T171000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 13
-END:VEVENT
-BEGIN:VEVENT
-UID:2307a4aa6e07c802ce06f4d3@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261001T110000
-DTEND;TZID=Europe/Zurich:20261001T120000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:384bb9e80e9f3a7c7f3b397f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261001T131000
-DTEND;TZID=Europe/Zurich:20261001T141000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:35d6c5d64530949711a9912f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261001T150000
-DTEND;TZID=Europe/Zurich:20261001T160000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:2e52f45bc9f3c09ad8e9e176@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261002T110000
-DTEND;TZID=Europe/Zurich:20261002T120000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:5d522b619f9c439627172fc4@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261002T130000
-DTEND;TZID=Europe/Zurich:20261002T140000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 7
-END:VEVENT
-BEGIN:VEVENT
-UID:70b9aebaff7fa85ca059ca57@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261002T151000
-DTEND;TZID=Europe/Zurich:20261002T161000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 28.09\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:7dc8caa0bf6d6cb072b38eb7@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261005T102000
-DTEND;TZID=Europe/Zurich:20261005T112000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:88b6708affe9c4f8f539a2e3@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261005T131500
-DTEND;TZID=Europe/Zurich:20261005T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:0344ca9968e6509da1c42e5d@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261005T153000
-DTEND;TZID=Europe/Zurich:20261005T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 11
-END:VEVENT
-BEGIN:VEVENT
-UID:cceb6cff1d53fecd60333258@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261006T111000
-DTEND;TZID=Europe/Zurich:20261006T121000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:4d214615c7bb25afcda6437a@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261006T152000
-DTEND;TZID=Europe/Zurich:20261006T162000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:e5f038afc2d367c803f9f7bc@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261007T101000
-DTEND;TZID=Europe/Zurich:20261007T111000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:f54646cd4bf1bcd3345b0187@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261007T120000
-DTEND;TZID=Europe/Zurich:20261007T130000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:384bff04fe15e600c8db4066@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261007T150000
-DTEND;TZID=Europe/Zurich:20261007T160000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:0ae3043999eda1f364f3340f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261008T102000
-DTEND;TZID=Europe/Zurich:20261008T112000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:a7178543ea99016ac0d76fbf@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261008T132000
-DTEND;TZID=Europe/Zurich:20261008T142000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:79cc29a00d7528aa75fafac3@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261009T102000
-DTEND;TZID=Europe/Zurich:20261009T112000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:4699c91907728ad09009c5eb@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261009T140000
-DTEND;TZID=Europe/Zurich:20261009T150000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 05.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:7b7441f0e5e49bce83c2ebd5@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261012T111500
-DTEND;TZID=Europe/Zurich:20261012T121500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:72ffe4309ce92f0f17a9fb0c@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261012T132000
-DTEND;TZID=Europe/Zurich:20261012T142000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:6036c699778dba60830f0e4d@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261012T173000
-DTEND;TZID=Europe/Zurich:20261012T183000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 13
-END:VEVENT
-BEGIN:VEVENT
-UID:6483aab2ec9bc36f6eb8da9f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261013T105000
-DTEND;TZID=Europe/Zurich:20261013T115000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:5fd7852e231f30865f29c9a3@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261013T150000
-DTEND;TZID=Europe/Zurich:20261013T160000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:7ae9fc678be05f85e7d6dd38@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261014T101500
-DTEND;TZID=Europe/Zurich:20261014T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:266346beab328370b5f54f3e@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261014T131500
-DTEND;TZID=Europe/Zurich:20261014T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:91cf708269a3c86879f44a1e@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261014T150000
-DTEND;TZID=Europe/Zurich:20261014T160000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:afd15169fff9cfa6926396be@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261015T111500
-DTEND;TZID=Europe/Zurich:20261015T121500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:ed08d424effffe478f1b8cf0@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261015T131500
-DTEND;TZID=Europe/Zurich:20261015T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:afcc75c29cd8b3c5e8f2080f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261015T153000
-DTEND;TZID=Europe/Zurich:20261015T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:3ea48eaa8c5d5e00a85cc717@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261016T101500
-DTEND;TZID=Europe/Zurich:20261016T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:c2838b285813330d47b4605a@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261016T153000
-DTEND;TZID=Europe/Zurich:20261016T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 12.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:31851400e0ad5aa7df1a80bb@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261019T093000
-DTEND;TZID=Europe/Zurich:20261019T103000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:c200b416a127b27f12a0d530@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261019T110000
-DTEND;TZID=Europe/Zurich:20261019T120000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:0ae72ef0f50993193ed0dc5e@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261019T143000
-DTEND;TZID=Europe/Zurich:20261019T153000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 11
-END:VEVENT
-BEGIN:VEVENT
-UID:afca71837248cdec8640dce5@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261020T093000
-DTEND;TZID=Europe/Zurich:20261020T103000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:175da6e29635decf993497cb@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261020T133000
-DTEND;TZID=Europe/Zurich:20261020T143000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 11
-END:VEVENT
-BEGIN:VEVENT
-UID:b19e211b4c544770c794ff3d@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261020T151500
-DTEND;TZID=Europe/Zurich:20261020T161500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:d123c811b980eeaab04ae69b@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261021T093000
-DTEND;TZID=Europe/Zurich:20261021T103000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:af359951919d65d8beeff587@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261021T124500
-DTEND;TZID=Europe/Zurich:20261021T134500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 12
-END:VEVENT
-BEGIN:VEVENT
-UID:d392a3321a32722b7386610c@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261021T150000
-DTEND;TZID=Europe/Zurich:20261021T160000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:4dfda37ad7ccf9903904c15d@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261022T111500
-DTEND;TZID=Europe/Zurich:20261022T121500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:43a7bebfb6d4e5fd60cefc47@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261022T133000
-DTEND;TZID=Europe/Zurich:20261022T143000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 11
-END:VEVENT
-BEGIN:VEVENT
-UID:c0700d401b91eb852234690f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261022T143000
-DTEND;TZID=Europe/Zurich:20261022T153000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:80b7d154f6374be94533cf52@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261023T093000
-DTEND;TZID=Europe/Zurich:20261023T103000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:06eed30d0a3ba61b5b156949@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261023T143000
-DTEND;TZID=Europe/Zurich:20261023T153000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 19.10\nLigne source : 11
-END:VEVENT
-BEGIN:VEVENT
-UID:8239527f1f09523be605ced6@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261026T093000
-DTEND;TZID=Europe/Zurich:20261026T103000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:2530849a701391d9098b570a@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261026T110000
-DTEND;TZID=Europe/Zurich:20261026T120000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:39582a61bfbb67eb7e048688@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261026T143000
-DTEND;TZID=Europe/Zurich:20261026T153000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 11
-END:VEVENT
-BEGIN:VEVENT
-UID:a8ac3ad0f8dc5285c5dd3938@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261027T103000
-DTEND;TZID=Europe/Zurich:20261027T113000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:4bf19e778f415115276a6acf@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261027T143000
-DTEND;TZID=Europe/Zurich:20261027T153000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 11
-END:VEVENT
-BEGIN:VEVENT
-UID:0de6dc757609b60bceca7060@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261027T163000
-DTEND;TZID=Europe/Zurich:20261027T173000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:a0332811fa6cf08f653d4dfa@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261028T111500
-DTEND;TZID=Europe/Zurich:20261028T121500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 7
-END:VEVENT
-BEGIN:VEVENT
-UID:04771eb8ef4bc805cd16fae8@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261028T123000
-DTEND;TZID=Europe/Zurich:20261028T133000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:e7c5b3988fc468a90fed7eb0@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261028T144500
-DTEND;TZID=Europe/Zurich:20261028T154500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 11
-END:VEVENT
-BEGIN:VEVENT
-UID:c1ccf479ad9ffe2ad8cd2714@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261029T093000
-DTEND;TZID=Europe/Zurich:20261029T103000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:0f1517f32a76b364602c1e72@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261029T111500
-DTEND;TZID=Europe/Zurich:20261029T121500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:323f5ea7ae648821f03ae61d@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261029T143000
-DTEND;TZID=Europe/Zurich:20261029T153000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 11
-END:VEVENT
-BEGIN:VEVENT
-UID:38a6425bda0adf27225d3c34@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261030T093000
-DTEND;TZID=Europe/Zurich:20261030T103000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 3
-END:VEVENT
-BEGIN:VEVENT
-UID:faf5bdf423e9a23449600d7c@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261030T110000
-DTEND;TZID=Europe/Zurich:20261030T120000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 8
-END:VEVENT
-BEGIN:VEVENT
-UID:56500b9b80a96f7a9b2ad9d1@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261030T140000
-DTEND;TZID=Europe/Zurich:20261030T150000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 26.10\nLigne source : 11
-END:VEVENT
-BEGIN:VEVENT
-UID:277d1078bf95e76dfaf5f6fb@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261102T100000
-DTEND;TZID=Europe/Zurich:20261102T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:14b5ec07be5e5ed58d46c138@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261102T130000
-DTEND;TZID=Europe/Zurich:20261102T140000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:5eb64e91d160efcb706e7917@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261103T101500
-DTEND;TZID=Europe/Zurich:20261103T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:7e01d836c863d39288c8a63a@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261103T130000
-DTEND;TZID=Europe/Zurich:20261103T140000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:cdd81e86034d6206a1be587f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261103T153000
-DTEND;TZID=Europe/Zurich:20261103T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:8e7baee58cf960a8dab55830@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261104T101500
-DTEND;TZID=Europe/Zurich:20261104T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:27511d777811db474eb0f429@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261104T130000
-DTEND;TZID=Europe/Zurich:20261104T140000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:3db73b7f18ca0a3536d7e7aa@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261104T153000
-DTEND;TZID=Europe/Zurich:20261104T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:91cd7238ed99d066bc75cdee@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261105T100000
-DTEND;TZID=Europe/Zurich:20261105T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:97ee604259610757de949603@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261105T153000
-DTEND;TZID=Europe/Zurich:20261105T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:33b0d16a043280e0d98bf59f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261106T101500
-DTEND;TZID=Europe/Zurich:20261106T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:3f054fd167bd7c6af01fb6ed@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261106T130000
-DTEND;TZID=Europe/Zurich:20261106T140000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 02.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:41999e932449568c29340ed0@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261109T100000
-DTEND;TZID=Europe/Zurich:20261109T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:e94bec17adf1e836fbca594c@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261109T123000
-DTEND;TZID=Europe/Zurich:20261109T133000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:a92e95e586573e1dd38e8961@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261109T160000
-DTEND;TZID=Europe/Zurich:20261109T170000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:a3fd7aa5a2995de82bf33e5c@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261110T100000
-DTEND;TZID=Europe/Zurich:20261110T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:7627fc827edca5a6d2f34003@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261110T133000
-DTEND;TZID=Europe/Zurich:20261110T143000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:b9d7088a75c774942b8416e3@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261111T101500
-DTEND;TZID=Europe/Zurich:20261111T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:de8b10f1b9adc78a42493ac4@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261111T150000
-DTEND;TZID=Europe/Zurich:20261111T160000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:10300b2f97cfee85d4e50527@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261112T100000
-DTEND;TZID=Europe/Zurich:20261112T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:4f4adc7450acf96262c23ebb@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261112T130000
-DTEND;TZID=Europe/Zurich:20261112T140000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:7888a05aeab173a912f8445f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261112T153000
-DTEND;TZID=Europe/Zurich:20261112T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:c0616974d5db54f20c84f0c3@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261113T100000
-DTEND;TZID=Europe/Zurich:20261113T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:2dc4dfa06cc6224da7a23651@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261113T130000
-DTEND;TZID=Europe/Zurich:20261113T140000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:99b547bfee0364fe151be3e3@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261113T153000
-DTEND;TZID=Europe/Zurich:20261113T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 09.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:6645fc635ecfdb4434775a43@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261116T100000
-DTEND;TZID=Europe/Zurich:20261116T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:2fc47c4353b0d371c8232eb6@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261116T130000
-DTEND;TZID=Europe/Zurich:20261116T140000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:0e4a67234e732d38cc9ca272@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261117T100000
-DTEND;TZID=Europe/Zurich:20261117T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:0fde726ec4b8bb622045adf6@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261117T123000
-DTEND;TZID=Europe/Zurich:20261117T133000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:1940d7722f391c5257ece030@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261117T153000
-DTEND;TZID=Europe/Zurich:20261117T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:15c79a9ef3f4807eec351047@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261118T101500
-DTEND;TZID=Europe/Zurich:20261118T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:91ac25b17c6300d143b1f9e4@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261118T131500
-DTEND;TZID=Europe/Zurich:20261118T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:ea07052d6a7eceb016e005c7@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261119T100000
-DTEND;TZID=Europe/Zurich:20261119T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:ee6cc7cadcb92527842943ed@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261119T130000
-DTEND;TZID=Europe/Zurich:20261119T140000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:f0b41776d294ada1244b28d8@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261119T153000
-DTEND;TZID=Europe/Zurich:20261119T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:d5814a19ce50df9111060861@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261120T100000
-DTEND;TZID=Europe/Zurich:20261120T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:d761111301fd50a06edd93cf@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261120T133000
-DTEND;TZID=Europe/Zurich:20261120T143000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:5e6a7535479f29b83b049673@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261120T160000
-DTEND;TZID=Europe/Zurich:20261120T170000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 16.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:32481fe740cb8ff325a0ac64@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261123T100000
-DTEND;TZID=Europe/Zurich:20261123T110000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:9362dfe36bc41357a54c9488@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261123T133000
-DTEND;TZID=Europe/Zurich:20261123T143000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:57aa4639022cc44a3371b1b2@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261123T160000
-DTEND;TZID=Europe/Zurich:20261123T170000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:4796320b28a2367c4ce4d839@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261124T101500
-DTEND;TZID=Europe/Zurich:20261124T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:53241a309f941304a421b841@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261124T123000
-DTEND;TZID=Europe/Zurich:20261124T133000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:12bf63a47d2523f45819f806@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261124T151500
-DTEND;TZID=Europe/Zurich:20261124T161500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:82e903897e67a25b6d0a8b70@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261125T101500
-DTEND;TZID=Europe/Zurich:20261125T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:461aeffa89394554f774a63b@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261125T133000
-DTEND;TZID=Europe/Zurich:20261125T143000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:70ca89128e551f4dec7d80ca@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261125T171500
-DTEND;TZID=Europe/Zurich:20261125T181500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:1290c948ad0e9a0f31c53f6b@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261126T101500
-DTEND;TZID=Europe/Zurich:20261126T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:e217bc21d991b7cdd206a9fa@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261126T131500
-DTEND;TZID=Europe/Zurich:20261126T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:1a423cb99f50d659a695fff0@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261126T154500
-DTEND;TZID=Europe/Zurich:20261126T164500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 14
-END:VEVENT
-BEGIN:VEVENT
-UID:8a8f8e68b0fd532e8337c469@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261127T101500
-DTEND;TZID=Europe/Zurich:20261127T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 5
-END:VEVENT
-BEGIN:VEVENT
-UID:fbc0f0a233d60e858c66111a@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261127T131500
-DTEND;TZID=Europe/Zurich:20261127T141500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 10
-END:VEVENT
-BEGIN:VEVENT
-UID:6b497ce42650874a02b6e7fe@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261127T153000
-DTEND;TZID=Europe/Zurich:20261127T163000
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 23.11\nLigne source : 13
-END:VEVENT
-BEGIN:VEVENT
-UID:63196cefe26c0bb36e74d012@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261130T101500
-DTEND;TZID=Europe/Zurich:20261130T111500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 30.11\nLigne source : 4
-END:VEVENT
-BEGIN:VEVENT
-UID:a9cbb055a51e95e42175eb86@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261130T124500
-DTEND;TZID=Europe/Zurich:20261130T134500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 30.11\nLigne source : 9
-END:VEVENT
-BEGIN:VEVENT
-UID:cea8d676af4124561d16375f@reservations-mouvement
-DTSTAMP:20260828T141936Z
-DTSTART;TZID=Europe/Zurich:20261130T161500
-DTEND;TZID=Europe/Zurich:20261130T171500
-SUMMARY:LKS
-LOCATION:Mouvement 3
-DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
- 30.11\nLigne source : 13
-END:VEVENT
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Reservations Excel//Calendrier Mouvement//FR
+
+CALSCALE:GREGORIAN
+
+METHOD:PUBLISH
+
+X-WR-CALNAME:Reservations - Mouvement 3
+
+X-WR-TIMEZONE:Europe/Zurich
+
+BEGIN:VEVENT
+
+UID:fa3b4d3a0370a182a505cde6@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260828T101500
+
+DTEND;TZID=Europe/Zurich:20260828T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 24.08\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:a2b8d52b21515dec058fc8a4@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260828T161500
+
+DTEND;TZID=Europe/Zurich:20260828T171500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 24.08\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:59ad91e1840e26eb4b8314d4@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260831T100000
+
+DTEND;TZID=Europe/Zurich:20260831T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 31.08\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:4df87805af707d6d06e9212b@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260831T131500
+
+DTEND;TZID=Europe/Zurich:20260831T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 31.08\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:19373557448ea59f479ce41f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260831T160000
+
+DTEND;TZID=Europe/Zurich:20260831T170000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 31.08\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:8503cc92ff2e26577a34cab4@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260901T103000
+
+DTEND;TZID=Europe/Zurich:20260901T113000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 31.08\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:b94c01d9a971529d304b2551@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260901T133000
+
+DTEND;TZID=Europe/Zurich:20260901T143000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 31.08\nLigne source : 7
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:d65a2e0fe0eabca7c2e0e6f6@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260903T133000
+
+DTEND;TZID=Europe/Zurich:20260903T143000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 31.08\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:dbeff43d95f8faa9dc803fe5@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260904T110000
+
+DTEND;TZID=Europe/Zurich:20260904T120000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 31.08\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:1556a92d41b2ea9d658bec42@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260907T105000
+
+DTEND;TZID=Europe/Zurich:20260907T115000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:e7d9ec142086682eb0f9b340@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260907T161500
+
+DTEND;TZID=Europe/Zurich:20260907T171500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:de9073e9fccb26b61aa70b8a@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260908T103000
+
+DTEND;TZID=Europe/Zurich:20260908T113000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:c33a40bc874b6dba56834910@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260908T153000
+
+DTEND;TZID=Europe/Zurich:20260908T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:e245dc479cbefdcb11819542@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260909T101500
+
+DTEND;TZID=Europe/Zurich:20260909T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:cbde784f3e83a9e90e4377d1@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260909T120000
+
+DTEND;TZID=Europe/Zurich:20260909T130000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:e52a6e4fa07ea85e480b322b@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260909T153000
+
+DTEND;TZID=Europe/Zurich:20260909T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:27da73429e412bd754ef1c4f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260910T094500
+
+DTEND;TZID=Europe/Zurich:20260910T104500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:896e0a0454bde5aefbf85af4@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260910T133000
+
+DTEND;TZID=Europe/Zurich:20260910T143000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:51822f09ffe7056d9f511db0@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260910T163000
+
+DTEND;TZID=Europe/Zurich:20260910T173000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 13
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:4ef55f27e3288741a3559ea9@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260911T110000
+
+DTEND;TZID=Europe/Zurich:20260911T120000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:3c8e7d89cbd36e91cf2b80d1@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260911T131500
+
+DTEND;TZID=Europe/Zurich:20260911T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:fa4403af7d98c3d00baeb633@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260911T153000
+
+DTEND;TZID=Europe/Zurich:20260911T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 07.09\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:77db725d8183c3c74c76711f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260914T101500
+
+DTEND;TZID=Europe/Zurich:20260914T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 14.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:e8ae3012e5e4214e655dd655@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260914T124500
+
+DTEND;TZID=Europe/Zurich:20260914T134500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 14.09\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:a7604ca8a2a55193b232b640@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260914T151500
+
+DTEND;TZID=Europe/Zurich:20260914T161500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 14.09\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:f19480c2d7c3cbd208497838@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260915T100000
+
+DTEND;TZID=Europe/Zurich:20260915T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 14.09\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:96072ddaa541443b72613da2@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260915T131500
+
+DTEND;TZID=Europe/Zurich:20260915T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 14.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:2a051986b1b078077a489247@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260915T154500
+
+DTEND;TZID=Europe/Zurich:20260915T164500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 14.09\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:c09d573f7f4f9304efb90763@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260916T101500
+
+DTEND;TZID=Europe/Zurich:20260916T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 14.09\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:33e8018421f84036c9a503a5@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260916T161500
+
+DTEND;TZID=Europe/Zurich:20260916T171500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 14.09\nLigne source : 13
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:06912f57bf7c1042643eb801@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260917T101500
+
+DTEND;TZID=Europe/Zurich:20260917T111500
+
+SUMMARY:CONFLIT - LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : CONFLIT\nFeuille so
+
+ urce : 14.09\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:a1e81502465f0c45c8d1ee22@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260917T110000
+
+DTEND;TZID=Europe/Zurich:20260917T120000
+
+SUMMARY:CONFLIT - LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : CONFLIT\nFeuille so
+
+ urce : 14.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:b2ccb67efcb90922fb03bcbd@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260917T151500
+
+DTEND;TZID=Europe/Zurich:20260917T161500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 14.09\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:f48c727e6f697c90bfbcd6af@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260918T104500
+
+DTEND;TZID=Europe/Zurich:20260918T114500
+
+SUMMARY:CONFLIT - LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : CONFLIT\nFeuille so
+
+ urce : 14.09\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:f38816e080037962cba560c4@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260918T113000
+
+DTEND;TZID=Europe/Zurich:20260918T123000
+
+SUMMARY:CONFLIT - LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : CONFLIT\nFeuille so
+
+ urce : 14.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:0c8bfa161b94bbeafc0815e9@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260918T151500
+
+DTEND;TZID=Europe/Zurich:20260918T161500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 14.09\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:bb734e1108603b4c5f998fc3@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260922T121500
+
+DTEND;TZID=Europe/Zurich:20260922T131500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:04859ff048ba143c9581574b@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260922T141500
+
+DTEND;TZID=Europe/Zurich:20260922T151500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 7
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:133f8781041c1ac56fb37867@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260922T160000
+
+DTEND;TZID=Europe/Zurich:20260922T170000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 13
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:0fb3265402d4f37d1e38476c@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260923T110000
+
+DTEND;TZID=Europe/Zurich:20260923T120000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:15f5695e6360efedd8a06dca@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260923T131500
+
+DTEND;TZID=Europe/Zurich:20260923T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:0e3aef637f616bbf989380b9@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260923T171500
+
+DTEND;TZID=Europe/Zurich:20260923T181500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 13
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:694a5b6aacaf2081ff5586f2@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260924T131500
+
+DTEND;TZID=Europe/Zurich:20260924T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:23325fb52b4b7fc9710e728c@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260924T150000
+
+DTEND;TZID=Europe/Zurich:20260924T160000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:b4b97f69b8417fe55596be68@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260925T110000
+
+DTEND;TZID=Europe/Zurich:20260925T120000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:c554a0bbff01b328cf642bf8@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260925T131500
+
+DTEND;TZID=Europe/Zurich:20260925T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:b4cfaa208eafeac4182f0665@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260925T154500
+
+DTEND;TZID=Europe/Zurich:20260925T164500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 21.09\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:00ae90ab4cb8e871cc63b25c@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260928T111500
+
+DTEND;TZID=Europe/Zurich:20260928T121500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:2bd45d80f7932d9eb6ca9f9a@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260928T123000
+
+DTEND;TZID=Europe/Zurich:20260928T133000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:a2798a253abcc41301e60fae@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260928T162000
+
+DTEND;TZID=Europe/Zurich:20260928T172000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 13
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:4e65193f2fa6548037fe012c@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260929T102000
+
+DTEND;TZID=Europe/Zurich:20260929T112000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:26381b9706ddfd2b177f485e@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260929T121500
+
+DTEND;TZID=Europe/Zurich:20260929T131500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:abbea3e778195cec752b3167@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260929T151500
+
+DTEND;TZID=Europe/Zurich:20260929T161500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:f07817355003570b331c8dbc@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260930T111000
+
+DTEND;TZID=Europe/Zurich:20260930T121000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:df9e75f82ab03948fc9fdbac@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260930T131000
+
+DTEND;TZID=Europe/Zurich:20260930T141000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:c73b86e9f008a35a2689e2f2@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20260930T161000
+
+DTEND;TZID=Europe/Zurich:20260930T171000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 13
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:2307a4aa6e07c802ce06f4d3@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261001T110000
+
+DTEND;TZID=Europe/Zurich:20261001T120000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:384bb9e80e9f3a7c7f3b397f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261001T131000
+
+DTEND;TZID=Europe/Zurich:20261001T141000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:35d6c5d64530949711a9912f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261001T150000
+
+DTEND;TZID=Europe/Zurich:20261001T160000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:2e52f45bc9f3c09ad8e9e176@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261002T110000
+
+DTEND;TZID=Europe/Zurich:20261002T120000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:5d522b619f9c439627172fc4@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261002T130000
+
+DTEND;TZID=Europe/Zurich:20261002T140000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 7
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:70b9aebaff7fa85ca059ca57@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261002T151000
+
+DTEND;TZID=Europe/Zurich:20261002T161000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 28.09\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:7dc8caa0bf6d6cb072b38eb7@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261005T102000
+
+DTEND;TZID=Europe/Zurich:20261005T112000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:88b6708affe9c4f8f539a2e3@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261005T131500
+
+DTEND;TZID=Europe/Zurich:20261005T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:0344ca9968e6509da1c42e5d@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261005T153000
+
+DTEND;TZID=Europe/Zurich:20261005T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 11
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:cceb6cff1d53fecd60333258@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261006T111000
+
+DTEND;TZID=Europe/Zurich:20261006T121000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:4d214615c7bb25afcda6437a@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261006T152000
+
+DTEND;TZID=Europe/Zurich:20261006T162000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:e5f038afc2d367c803f9f7bc@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261007T101000
+
+DTEND;TZID=Europe/Zurich:20261007T111000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:f54646cd4bf1bcd3345b0187@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261007T120000
+
+DTEND;TZID=Europe/Zurich:20261007T130000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:384bff04fe15e600c8db4066@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261007T150000
+
+DTEND;TZID=Europe/Zurich:20261007T160000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:0ae3043999eda1f364f3340f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261008T102000
+
+DTEND;TZID=Europe/Zurich:20261008T112000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:a7178543ea99016ac0d76fbf@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261008T132000
+
+DTEND;TZID=Europe/Zurich:20261008T142000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:79cc29a00d7528aa75fafac3@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261009T102000
+
+DTEND;TZID=Europe/Zurich:20261009T112000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:4699c91907728ad09009c5eb@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261009T140000
+
+DTEND;TZID=Europe/Zurich:20261009T150000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 05.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:7b7441f0e5e49bce83c2ebd5@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261012T111500
+
+DTEND;TZID=Europe/Zurich:20261012T121500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:72ffe4309ce92f0f17a9fb0c@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261012T132000
+
+DTEND;TZID=Europe/Zurich:20261012T142000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:6036c699778dba60830f0e4d@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261012T173000
+
+DTEND;TZID=Europe/Zurich:20261012T183000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 13
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:6483aab2ec9bc36f6eb8da9f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261013T105000
+
+DTEND;TZID=Europe/Zurich:20261013T115000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:5fd7852e231f30865f29c9a3@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261013T150000
+
+DTEND;TZID=Europe/Zurich:20261013T160000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:7ae9fc678be05f85e7d6dd38@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261014T101500
+
+DTEND;TZID=Europe/Zurich:20261014T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:266346beab328370b5f54f3e@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261014T131500
+
+DTEND;TZID=Europe/Zurich:20261014T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:91cf708269a3c86879f44a1e@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261014T150000
+
+DTEND;TZID=Europe/Zurich:20261014T160000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:afd15169fff9cfa6926396be@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261015T111500
+
+DTEND;TZID=Europe/Zurich:20261015T121500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:ed08d424effffe478f1b8cf0@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261015T131500
+
+DTEND;TZID=Europe/Zurich:20261015T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:afcc75c29cd8b3c5e8f2080f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261015T153000
+
+DTEND;TZID=Europe/Zurich:20261015T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:3ea48eaa8c5d5e00a85cc717@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261016T101500
+
+DTEND;TZID=Europe/Zurich:20261016T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:c2838b285813330d47b4605a@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261016T153000
+
+DTEND;TZID=Europe/Zurich:20261016T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 12.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:31851400e0ad5aa7df1a80bb@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261019T093000
+
+DTEND;TZID=Europe/Zurich:20261019T103000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:c200b416a127b27f12a0d530@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261019T110000
+
+DTEND;TZID=Europe/Zurich:20261019T120000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:0ae72ef0f50993193ed0dc5e@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261019T143000
+
+DTEND;TZID=Europe/Zurich:20261019T153000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 11
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:afca71837248cdec8640dce5@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261020T093000
+
+DTEND;TZID=Europe/Zurich:20261020T103000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:175da6e29635decf993497cb@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261020T133000
+
+DTEND;TZID=Europe/Zurich:20261020T143000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 11
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:b19e211b4c544770c794ff3d@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261020T151500
+
+DTEND;TZID=Europe/Zurich:20261020T161500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:d123c811b980eeaab04ae69b@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261021T093000
+
+DTEND;TZID=Europe/Zurich:20261021T103000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:af359951919d65d8beeff587@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261021T124500
+
+DTEND;TZID=Europe/Zurich:20261021T134500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 12
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:d392a3321a32722b7386610c@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261021T150000
+
+DTEND;TZID=Europe/Zurich:20261021T160000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:4dfda37ad7ccf9903904c15d@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261022T111500
+
+DTEND;TZID=Europe/Zurich:20261022T121500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:43a7bebfb6d4e5fd60cefc47@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261022T133000
+
+DTEND;TZID=Europe/Zurich:20261022T143000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 11
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:c0700d401b91eb852234690f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261022T143000
+
+DTEND;TZID=Europe/Zurich:20261022T153000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:80b7d154f6374be94533cf52@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261023T093000
+
+DTEND;TZID=Europe/Zurich:20261023T103000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:06eed30d0a3ba61b5b156949@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261023T143000
+
+DTEND;TZID=Europe/Zurich:20261023T153000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 19.10\nLigne source : 11
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:8239527f1f09523be605ced6@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261026T093000
+
+DTEND;TZID=Europe/Zurich:20261026T103000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:2530849a701391d9098b570a@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261026T110000
+
+DTEND;TZID=Europe/Zurich:20261026T120000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:39582a61bfbb67eb7e048688@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261026T143000
+
+DTEND;TZID=Europe/Zurich:20261026T153000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 11
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:a8ac3ad0f8dc5285c5dd3938@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261027T103000
+
+DTEND;TZID=Europe/Zurich:20261027T113000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:4bf19e778f415115276a6acf@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261027T143000
+
+DTEND;TZID=Europe/Zurich:20261027T153000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 11
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:0de6dc757609b60bceca7060@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261027T163000
+
+DTEND;TZID=Europe/Zurich:20261027T173000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:a0332811fa6cf08f653d4dfa@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261028T111500
+
+DTEND;TZID=Europe/Zurich:20261028T121500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 7
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:04771eb8ef4bc805cd16fae8@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261028T123000
+
+DTEND;TZID=Europe/Zurich:20261028T133000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:e7c5b3988fc468a90fed7eb0@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261028T144500
+
+DTEND;TZID=Europe/Zurich:20261028T154500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 11
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:c1ccf479ad9ffe2ad8cd2714@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261029T093000
+
+DTEND;TZID=Europe/Zurich:20261029T103000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:0f1517f32a76b364602c1e72@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261029T111500
+
+DTEND;TZID=Europe/Zurich:20261029T121500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:323f5ea7ae648821f03ae61d@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261029T143000
+
+DTEND;TZID=Europe/Zurich:20261029T153000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 11
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:38a6425bda0adf27225d3c34@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261030T093000
+
+DTEND;TZID=Europe/Zurich:20261030T103000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 3
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:faf5bdf423e9a23449600d7c@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261030T110000
+
+DTEND;TZID=Europe/Zurich:20261030T120000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 8
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:56500b9b80a96f7a9b2ad9d1@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261030T140000
+
+DTEND;TZID=Europe/Zurich:20261030T150000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 26.10\nLigne source : 11
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:277d1078bf95e76dfaf5f6fb@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261102T100000
+
+DTEND;TZID=Europe/Zurich:20261102T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:14b5ec07be5e5ed58d46c138@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261102T130000
+
+DTEND;TZID=Europe/Zurich:20261102T140000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:5eb64e91d160efcb706e7917@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261103T101500
+
+DTEND;TZID=Europe/Zurich:20261103T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:7e01d836c863d39288c8a63a@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261103T130000
+
+DTEND;TZID=Europe/Zurich:20261103T140000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:cdd81e86034d6206a1be587f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261103T153000
+
+DTEND;TZID=Europe/Zurich:20261103T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:8e7baee58cf960a8dab55830@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261104T101500
+
+DTEND;TZID=Europe/Zurich:20261104T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:27511d777811db474eb0f429@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261104T130000
+
+DTEND;TZID=Europe/Zurich:20261104T140000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:3db73b7f18ca0a3536d7e7aa@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261104T153000
+
+DTEND;TZID=Europe/Zurich:20261104T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:91cd7238ed99d066bc75cdee@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261105T100000
+
+DTEND;TZID=Europe/Zurich:20261105T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:97ee604259610757de949603@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261105T153000
+
+DTEND;TZID=Europe/Zurich:20261105T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:33b0d16a043280e0d98bf59f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261106T101500
+
+DTEND;TZID=Europe/Zurich:20261106T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:3f054fd167bd7c6af01fb6ed@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261106T130000
+
+DTEND;TZID=Europe/Zurich:20261106T140000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 02.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:41999e932449568c29340ed0@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261109T100000
+
+DTEND;TZID=Europe/Zurich:20261109T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:e94bec17adf1e836fbca594c@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261109T123000
+
+DTEND;TZID=Europe/Zurich:20261109T133000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:a92e95e586573e1dd38e8961@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261109T160000
+
+DTEND;TZID=Europe/Zurich:20261109T170000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:a3fd7aa5a2995de82bf33e5c@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261110T100000
+
+DTEND;TZID=Europe/Zurich:20261110T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:7627fc827edca5a6d2f34003@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261110T133000
+
+DTEND;TZID=Europe/Zurich:20261110T143000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:b9d7088a75c774942b8416e3@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261111T101500
+
+DTEND;TZID=Europe/Zurich:20261111T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:de8b10f1b9adc78a42493ac4@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261111T150000
+
+DTEND;TZID=Europe/Zurich:20261111T160000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:10300b2f97cfee85d4e50527@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261112T100000
+
+DTEND;TZID=Europe/Zurich:20261112T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:4f4adc7450acf96262c23ebb@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261112T130000
+
+DTEND;TZID=Europe/Zurich:20261112T140000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:7888a05aeab173a912f8445f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261112T153000
+
+DTEND;TZID=Europe/Zurich:20261112T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:c0616974d5db54f20c84f0c3@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261113T100000
+
+DTEND;TZID=Europe/Zurich:20261113T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:2dc4dfa06cc6224da7a23651@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261113T130000
+
+DTEND;TZID=Europe/Zurich:20261113T140000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:99b547bfee0364fe151be3e3@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261113T153000
+
+DTEND;TZID=Europe/Zurich:20261113T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 09.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:6645fc635ecfdb4434775a43@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261116T100000
+
+DTEND;TZID=Europe/Zurich:20261116T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:2fc47c4353b0d371c8232eb6@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261116T130000
+
+DTEND;TZID=Europe/Zurich:20261116T140000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:0e4a67234e732d38cc9ca272@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261117T100000
+
+DTEND;TZID=Europe/Zurich:20261117T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:0fde726ec4b8bb622045adf6@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261117T123000
+
+DTEND;TZID=Europe/Zurich:20261117T133000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:1940d7722f391c5257ece030@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261117T153000
+
+DTEND;TZID=Europe/Zurich:20261117T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:15c79a9ef3f4807eec351047@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261118T101500
+
+DTEND;TZID=Europe/Zurich:20261118T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:91ac25b17c6300d143b1f9e4@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261118T131500
+
+DTEND;TZID=Europe/Zurich:20261118T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:ea07052d6a7eceb016e005c7@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261119T100000
+
+DTEND;TZID=Europe/Zurich:20261119T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:ee6cc7cadcb92527842943ed@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261119T130000
+
+DTEND;TZID=Europe/Zurich:20261119T140000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:f0b41776d294ada1244b28d8@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261119T153000
+
+DTEND;TZID=Europe/Zurich:20261119T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:d5814a19ce50df9111060861@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261120T100000
+
+DTEND;TZID=Europe/Zurich:20261120T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:d761111301fd50a06edd93cf@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261120T133000
+
+DTEND;TZID=Europe/Zurich:20261120T143000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:5e6a7535479f29b83b049673@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261120T160000
+
+DTEND;TZID=Europe/Zurich:20261120T170000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 16.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:32481fe740cb8ff325a0ac64@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261123T100000
+
+DTEND;TZID=Europe/Zurich:20261123T110000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:9362dfe36bc41357a54c9488@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261123T133000
+
+DTEND;TZID=Europe/Zurich:20261123T143000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:57aa4639022cc44a3371b1b2@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261123T160000
+
+DTEND;TZID=Europe/Zurich:20261123T170000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:4796320b28a2367c4ce4d839@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261124T101500
+
+DTEND;TZID=Europe/Zurich:20261124T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:53241a309f941304a421b841@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261124T123000
+
+DTEND;TZID=Europe/Zurich:20261124T133000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:12bf63a47d2523f45819f806@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261124T151500
+
+DTEND;TZID=Europe/Zurich:20261124T161500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:82e903897e67a25b6d0a8b70@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261125T101500
+
+DTEND;TZID=Europe/Zurich:20261125T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:461aeffa89394554f774a63b@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261125T133000
+
+DTEND;TZID=Europe/Zurich:20261125T143000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:70ca89128e551f4dec7d80ca@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261125T171500
+
+DTEND;TZID=Europe/Zurich:20261125T181500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:1290c948ad0e9a0f31c53f6b@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261126T101500
+
+DTEND;TZID=Europe/Zurich:20261126T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:e217bc21d991b7cdd206a9fa@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261126T131500
+
+DTEND;TZID=Europe/Zurich:20261126T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:1a423cb99f50d659a695fff0@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261126T154500
+
+DTEND;TZID=Europe/Zurich:20261126T164500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 14
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:8a8f8e68b0fd532e8337c469@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261127T101500
+
+DTEND;TZID=Europe/Zurich:20261127T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 5
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:fbc0f0a233d60e858c66111a@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261127T131500
+
+DTEND;TZID=Europe/Zurich:20261127T141500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 10
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:6b497ce42650874a02b6e7fe@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261127T153000
+
+DTEND;TZID=Europe/Zurich:20261127T163000
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 23.11\nLigne source : 13
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:63196cefe26c0bb36e74d012@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261130T101500
+
+DTEND;TZID=Europe/Zurich:20261130T111500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 30.11\nLigne source : 4
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:a9cbb055a51e95e42175eb86@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261130T124500
+
+DTEND;TZID=Europe/Zurich:20261130T134500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 30.11\nLigne source : 9
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:cea8d676af4124561d16375f@reservations-mouvement
+
+DTSTAMP:20260828T141936Z
+
+DTSTART;TZID=Europe/Zurich:20261130T161500
+
+DTEND;TZID=Europe/Zurich:20261130T171500
+
+SUMMARY:LKS
+
+LOCATION:Mouvement 3
+
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+
+ 30.11\nLigne source : 13
+
+END:VEVENT
+
+BEGIN:VEVENT
+UID:27be12187df6145c6a695c65@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261201T103000
+DTEND;TZID=Europe/Zurich:20261201T113000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 30.11\nLigne source : 4
+END:VEVENT
+BEGIN:VEVENT
+UID:942b5a7e8e134c45bec428f9@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261201T131500
+DTEND;TZID=Europe/Zurich:20261201T141500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 30.11\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:01fc3871ebb3993d0f3e1b6e@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261201T170000
+DTEND;TZID=Europe/Zurich:20261201T180000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 30.11\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:a96021d6726e50817e0d6b21@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261203T103000
+DTEND;TZID=Europe/Zurich:20261203T113000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 30.11\nLigne source : 4
+END:VEVENT
+BEGIN:VEVENT
+UID:0faf027826eb70b8b09a73b2@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261203T131500
+DTEND;TZID=Europe/Zurich:20261203T141500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 30.11\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb803f2b116e65b26f8b8df@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261203T170000
+DTEND;TZID=Europe/Zurich:20261203T180000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 30.11\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:280ad12db89cb2a75ea799e3@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261204T101500
+DTEND;TZID=Europe/Zurich:20261204T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 30.11\nLigne source : 4
+END:VEVENT
+BEGIN:VEVENT
+UID:29c9758d8eb84993d22f76c6@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261204T131500
+DTEND;TZID=Europe/Zurich:20261204T141500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 30.11\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:263de19bc2140bbf337d8a50@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261204T170000
+DTEND;TZID=Europe/Zurich:20261204T180000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 30.11\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:0106269174b9733954932164@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261207T101500
+DTEND;TZID=Europe/Zurich:20261207T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:3ed72476518691f71a8e3513@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261207T133000
+DTEND;TZID=Europe/Zurich:20261207T143000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:66709c0e7bfd8abf2f43d463@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261207T161500
+DTEND;TZID=Europe/Zurich:20261207T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 14
+END:VEVENT
+BEGIN:VEVENT
+UID:fc03182d40d6861fe18a6800@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261208T101500
+DTEND;TZID=Europe/Zurich:20261208T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:038f1390b4d6cc23b832b87d@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261208T153000
+DTEND;TZID=Europe/Zurich:20261208T163000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:c3b96acaeca4777c5fba21fb@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261209T101500
+DTEND;TZID=Europe/Zurich:20261209T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:67ae836a71d04e1d316a9cfc@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261209T131500
+DTEND;TZID=Europe/Zurich:20261209T141500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:213697d4accf9d87d6f6dd8d@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261209T161500
+DTEND;TZID=Europe/Zurich:20261209T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 14
+END:VEVENT
+BEGIN:VEVENT
+UID:a872bad0182191bb73cec324@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261211T101500
+DTEND;TZID=Europe/Zurich:20261211T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:642070ef5682df0c202edde9@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261211T133000
+DTEND;TZID=Europe/Zurich:20261211T143000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:ee0fcdf8a85cf205e12bbed7@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261211T163000
+DTEND;TZID=Europe/Zurich:20261211T173000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 07.12\nLigne source : 14
+END:VEVENT
+BEGIN:VEVENT
+UID:80a4aedabaee318e101c69c5@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261214T101500
+DTEND;TZID=Europe/Zurich:20261214T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:8ba0f620b408a2f26c08cc62@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261214T131500
+DTEND;TZID=Europe/Zurich:20261214T141500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:354ea234573d95f2cf63faa3@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261215T101500
+DTEND;TZID=Europe/Zurich:20261215T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:676cd5397a9e2f016f04c904@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261215T133000
+DTEND;TZID=Europe/Zurich:20261215T143000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:5ab2e6dbab0b4d42988369ce@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261216T103000
+DTEND;TZID=Europe/Zurich:20261216T113000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:84bd109f25794607efd7e0fc@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261216T133000
+DTEND;TZID=Europe/Zurich:20261216T143000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:b00ee9ec5c0d942467769642@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261216T161500
+DTEND;TZID=Europe/Zurich:20261216T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 14
+END:VEVENT
+BEGIN:VEVENT
+UID:34c71ed0f23c35b5ec37e8c8@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261217T101500
+DTEND;TZID=Europe/Zurich:20261217T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:6d49226ad20381817045e7dc@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261217T131500
+DTEND;TZID=Europe/Zurich:20261217T141500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:0d38ffcb4cb62e72285b2b29@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261217T163000
+DTEND;TZID=Europe/Zurich:20261217T173000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 14
+END:VEVENT
+BEGIN:VEVENT
+UID:15641452d5f160d52b33de37@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261218T101500
+DTEND;TZID=Europe/Zurich:20261218T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:7db58de1142c2453ed79d8af@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261218T133000
+DTEND;TZID=Europe/Zurich:20261218T143000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:ce3111a89831ad60fc3a1a50@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261218T163000
+DTEND;TZID=Europe/Zurich:20261218T173000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 14.12\nLigne source : 14
+END:VEVENT
+BEGIN:VEVENT
+UID:fe485b0bd81b4ec43ba634df@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261221T101500
+DTEND;TZID=Europe/Zurich:20261221T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 21.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:7aaa17356f4579b0b219b3c4@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261221T133000
+DTEND;TZID=Europe/Zurich:20261221T143000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 21.12\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:cd39c464c99781464e70fccb@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261221T163000
+DTEND;TZID=Europe/Zurich:20261221T173000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 21.12\nLigne source : 14
+END:VEVENT
+BEGIN:VEVENT
+UID:ba21b4d191cfde5ab48ede81@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261223T101500
+DTEND;TZID=Europe/Zurich:20261223T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 21.12\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:de364792c25f2658594ee3ef@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261223T133000
+DTEND;TZID=Europe/Zurich:20261223T143000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 21.12\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:9966c754edcdfc9608c65634@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20261223T163000
+DTEND;TZID=Europe/Zurich:20261223T173000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 21.12\nLigne source : 14
+END:VEVENT
+BEGIN:VEVENT
+UID:08b38dc0583dacae9c23f9ce@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270104T111500
+DTEND;TZID=Europe/Zurich:20270104T121500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 4
+END:VEVENT
+BEGIN:VEVENT
+UID:51cd580047cc24cbf4ae6110@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270104T140000
+DTEND;TZID=Europe/Zurich:20270104T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:fada9bbd2fc17ef78e6a574f@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270104T161500
+DTEND;TZID=Europe/Zurich:20270104T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 8
+END:VEVENT
+BEGIN:VEVENT
+UID:0d92ec7501de07feeb48b170@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270105T111500
+DTEND;TZID=Europe/Zurich:20270105T121500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cdccc86e7bb8cfeb8e977976@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270105T140000
+DTEND;TZID=Europe/Zurich:20270105T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:e84b141f45d09cd4f47c5c18@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270105T163000
+DTEND;TZID=Europe/Zurich:20270105T173000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 8
+END:VEVENT
+BEGIN:VEVENT
+UID:e7f4807743fd043f898ccb1f@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270106T100000
+DTEND;TZID=Europe/Zurich:20270106T110000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 2
+END:VEVENT
+BEGIN:VEVENT
+UID:959bfac5af54ab42e2055664@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270106T140000
+DTEND;TZID=Europe/Zurich:20270106T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 6
+END:VEVENT
+BEGIN:VEVENT
+UID:470b6c27e1b4fb06d4947301@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270106T160000
+DTEND;TZID=Europe/Zurich:20270106T170000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:bebae8894d6ae180ca2f13d3@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270107T101500
+DTEND;TZID=Europe/Zurich:20270107T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 6
+END:VEVENT
+BEGIN:VEVENT
+UID:1bc5dcfbc7bf7c93aedea557@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270107T113000
+DTEND;TZID=Europe/Zurich:20270107T123000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 4
+END:VEVENT
+BEGIN:VEVENT
+UID:ad2b40d8a70e6fc59e3c2b2c@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270107T140000
+DTEND;TZID=Europe/Zurich:20270107T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:fffabfe9770cb1e387f36b91@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270108T110000
+DTEND;TZID=Europe/Zurich:20270108T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 4
+END:VEVENT
+BEGIN:VEVENT
+UID:61ae766c740b19d0a61ff98a@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270108T140000
+DTEND;TZID=Europe/Zurich:20270108T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 10
+END:VEVENT
+BEGIN:VEVENT
+UID:8d4ba05e230212ad6a39cbf3@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270108T153000
+DTEND;TZID=Europe/Zurich:20270108T163000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 04.01.27\nLigne source : 8
+END:VEVENT
+BEGIN:VEVENT
+UID:46865fc651a5cd519f23e950@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270111T140000
+DTEND;TZID=Europe/Zurich:20270111T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:e2eee3f5ee52c233fb8619f7@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270111T161500
+DTEND;TZID=Europe/Zurich:20270111T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:40cc6b6303e6a530dd529555@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270112T111500
+DTEND;TZID=Europe/Zurich:20270112T121500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:646c3b61528d8bddaf6667b2@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270112T164500
+DTEND;TZID=Europe/Zurich:20270112T174500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:36c886ca9fa1d83cd4acbbad@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270113T110000
+DTEND;TZID=Europe/Zurich:20270113T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:e14d01a517d95e77e3a85ae8@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270114T110000
+DTEND;TZID=Europe/Zurich:20270114T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:6d85074bdc410fc7cc8f3b70@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270114T140000
+DTEND;TZID=Europe/Zurich:20270114T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 11
+END:VEVENT
+BEGIN:VEVENT
+UID:14a8129d7a26c026e29b9670@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270114T163000
+DTEND;TZID=Europe/Zurich:20270114T173000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:4a833dd1f3043115eae3bfb3@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270115T101500
+DTEND;TZID=Europe/Zurich:20270115T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:2b59ce6aad253d20efa31299@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270115T123000
+DTEND;TZID=Europe/Zurich:20270115T133000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:05eceee2182032591dd088ee@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270115T150000
+DTEND;TZID=Europe/Zurich:20270115T160000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 11.01.27\nLigne source : 12
+END:VEVENT
+BEGIN:VEVENT
+UID:4dbc22923d6973803e9db25c@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270118T110000
+DTEND;TZID=Europe/Zurich:20270118T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:fd627df286387c242c888f7d@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270118T140000
+DTEND;TZID=Europe/Zurich:20270118T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cad5ac38b6d86f39d3f0582e@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270119T101500
+DTEND;TZID=Europe/Zurich:20270119T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 3
+END:VEVENT
+BEGIN:VEVENT
+UID:8d83a73abc0bfb1c8b01d15d@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270119T120000
+DTEND;TZID=Europe/Zurich:20270119T130000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:0a201f2dbce41697b85e835c@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270119T140000
+DTEND;TZID=Europe/Zurich:20270119T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 11
+END:VEVENT
+BEGIN:VEVENT
+UID:ffc06f3cfdcc528bd31a5f12@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270120T110000
+DTEND;TZID=Europe/Zurich:20270120T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:081ce1f4ec23f764f429e961@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270120T140000
+DTEND;TZID=Europe/Zurich:20270120T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:60c970b3d478dadbc685ab16@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270121T110000
+DTEND;TZID=Europe/Zurich:20270121T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:0832867176f5785dcb3161d4@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270121T140000
+DTEND;TZID=Europe/Zurich:20270121T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c1216709eaea378abcb96e@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270121T160000
+DTEND;TZID=Europe/Zurich:20270121T170000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:9350676391514cb1b1d5976b@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270122T110000
+DTEND;TZID=Europe/Zurich:20270122T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:0165e721a77a9a73d927a441@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270122T140000
+DTEND;TZID=Europe/Zurich:20270122T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:f9582bd93a2f18f4b26ac6a7@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270122T160000
+DTEND;TZID=Europe/Zurich:20270122T170000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 18.01.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:0803378f61e68afb4000c193@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270125T111500
+DTEND;TZID=Europe/Zurich:20270125T121500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:833c117dc3890f25b270303e@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270125T140000
+DTEND;TZID=Europe/Zurich:20270125T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:f72f19324f9b8a0e0c3d046a@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270126T110000
+DTEND;TZID=Europe/Zurich:20270126T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:fdcb3889a6fd00a8ee547440@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270126T140000
+DTEND;TZID=Europe/Zurich:20270126T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:f4db719cf3431737717ae629@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270126T161500
+DTEND;TZID=Europe/Zurich:20270126T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:eea4e655b287c5689854d32d@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270127T110000
+DTEND;TZID=Europe/Zurich:20270127T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:1dee01aca4d154aa95ef8e84@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270127T140000
+DTEND;TZID=Europe/Zurich:20270127T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:66597bfbf72f3fc551e5eb6c@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270127T161500
+DTEND;TZID=Europe/Zurich:20270127T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:b0e5bc674f651687d11832ae@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270128T101500
+DTEND;TZID=Europe/Zurich:20270128T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 3
+END:VEVENT
+BEGIN:VEVENT
+UID:9c984e76524a785398c998f9@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270128T140000
+DTEND;TZID=Europe/Zurich:20270128T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:e7dec32cd54867db451be53c@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270128T160000
+DTEND;TZID=Europe/Zurich:20270128T170000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:9743cb08fed81da3ba80855d@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270129T110000
+DTEND;TZID=Europe/Zurich:20270129T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:600aefd0c14d05fb54cc8220@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270129T140000
+DTEND;TZID=Europe/Zurich:20270129T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:43ce3a1e37f72e116eda0f27@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270129T161500
+DTEND;TZID=Europe/Zurich:20270129T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 25.01.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:94da4e417092e243c15b0cc1@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270201T110000
+DTEND;TZID=Europe/Zurich:20270201T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:a990b8f510afcb6e077b1e6f@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270201T140000
+DTEND;TZID=Europe/Zurich:20270201T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 11
+END:VEVENT
+BEGIN:VEVENT
+UID:65e1af2ad2823f3a3b5d6504@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270201T161500
+DTEND;TZID=Europe/Zurich:20270201T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:da945c3999f3d859a99faa94@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270202T110000
+DTEND;TZID=Europe/Zurich:20270202T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:2533c3efe5e3504893c1c098@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270202T140000
+DTEND;TZID=Europe/Zurich:20270202T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 11
+END:VEVENT
+BEGIN:VEVENT
+UID:309b5f1ce1c582172a10f934@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270202T151500
+DTEND;TZID=Europe/Zurich:20270202T161500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:d9a52a48b23c046f8996e441@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270203T110000
+DTEND;TZID=Europe/Zurich:20270203T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:a041f31627bfd88e457c92f7@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270203T161500
+DTEND;TZID=Europe/Zurich:20270203T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:a93f9da8f05441318c52ee22@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270204T110000
+DTEND;TZID=Europe/Zurich:20270204T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:9ce429ae5e843c4085f41f10@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270204T140000
+DTEND;TZID=Europe/Zurich:20270204T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:a85d8f95d4992f038c90c3cf@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270204T153000
+DTEND;TZID=Europe/Zurich:20270204T163000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:1570d7c8ecb0028f5aca5d1c@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270205T111500
+DTEND;TZID=Europe/Zurich:20270205T121500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:a75c35c33c2ddd0f6445efa5@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270205T140000
+DTEND;TZID=Europe/Zurich:20270205T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:701e9873bb9b0fd3db7e3579@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270205T163000
+DTEND;TZID=Europe/Zurich:20270205T173000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 01.02.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:ffff5e33a2d7647d4b3d32e0@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270208T140000
+DTEND;TZID=Europe/Zurich:20270208T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 3
+END:VEVENT
+BEGIN:VEVENT
+UID:35a1c9ab43768d7e3d5c2475@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270208T160000
+DTEND;TZID=Europe/Zurich:20270208T170000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 9
+END:VEVENT
+BEGIN:VEVENT
+UID:bbee4163ae4d0b23fb5cf79e@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270209T110000
+DTEND;TZID=Europe/Zurich:20270209T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:127fb342fc983d457c432636@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270209T140000
+DTEND;TZID=Europe/Zurich:20270209T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:9c7a78de620f50100cc14e78@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270209T161500
+DTEND;TZID=Europe/Zurich:20270209T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:456b90c263e23e8c3e0ce434@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270210T110000
+DTEND;TZID=Europe/Zurich:20270210T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:e4dc847f677298a0f0d4e9ea@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270210T140000
+DTEND;TZID=Europe/Zurich:20270210T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:899d39b55ca7513721269e14@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270210T160000
+DTEND;TZID=Europe/Zurich:20270210T170000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:5761cc30e2a41fb8901b9622@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270211T110000
+DTEND;TZID=Europe/Zurich:20270211T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:7423994a98dba268a42fbc7f@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270211T140000
+DTEND;TZID=Europe/Zurich:20270211T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:2a10a5056cf4ebbaaf6f5b6a@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270211T160000
+DTEND;TZID=Europe/Zurich:20270211T170000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:30e67abe0aae348228b3a86b@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270212T110000
+DTEND;TZID=Europe/Zurich:20270212T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:fe4c9fc32a3a9c3dfe144e22@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270212T140000
+DTEND;TZID=Europe/Zurich:20270212T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 08.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:dc282b465e5f19ea5947cc46@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270215T101500
+DTEND;TZID=Europe/Zurich:20270215T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 15.02.27\nLigne source : 3
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f056c3fff7a5fae9b2eb3d@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270215T140000
+DTEND;TZID=Europe/Zurich:20270215T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 15.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:30209c92bfedccb589364167@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270216T101500
+DTEND;TZID=Europe/Zurich:20270216T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 15.02.27\nLigne source : 3
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7969c3e5d50188c2b608b4@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270216T121500
+DTEND;TZID=Europe/Zurich:20270216T131500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 15.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:01e0c7093d34b53b0d7e505a@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270217T111500
+DTEND;TZID=Europe/Zurich:20270217T121500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 15.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:e3c753d15014770cfa5e10e3@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270217T140000
+DTEND;TZID=Europe/Zurich:20270217T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 15.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:3995148cea8ae156118148b3@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270218T110000
+DTEND;TZID=Europe/Zurich:20270218T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 15.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:9499805042c8aac5a3acd43f@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270218T140000
+DTEND;TZID=Europe/Zurich:20270218T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 15.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:e0908d777d7cb8982264907f@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270219T101500
+DTEND;TZID=Europe/Zurich:20270219T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 15.02.27\nLigne source : 3
+END:VEVENT
+BEGIN:VEVENT
+UID:c315194a2ceebb58a83c5da9@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270219T121500
+DTEND;TZID=Europe/Zurich:20270219T131500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 15.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:aca16d2fed8af3aa47f3886d@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270222T101500
+DTEND;TZID=Europe/Zurich:20270222T111500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 3
+END:VEVENT
+BEGIN:VEVENT
+UID:20ad468decb88a50d4d756f4@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270222T140000
+DTEND;TZID=Europe/Zurich:20270222T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:35005395fa52d849cd6fc384@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270222T160000
+DTEND;TZID=Europe/Zurich:20270222T170000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:c58b90ce4af6b80f7ef05741@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270223T110000
+DTEND;TZID=Europe/Zurich:20270223T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:12a8187866e493af8845ffea@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270223T140000
+DTEND;TZID=Europe/Zurich:20270223T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:04ddb8fcc9648a2377c97ae4@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270223T160000
+DTEND;TZID=Europe/Zurich:20270223T170000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:72d89ee6a50da78945e9c3f9@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270224T120000
+DTEND;TZID=Europe/Zurich:20270224T130000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:0f0cffe3fe6feb12d60061d4@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270224T140000
+DTEND;TZID=Europe/Zurich:20270224T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:e0a1debecedfb3a6b13a5aab@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270224T161500
+DTEND;TZID=Europe/Zurich:20270224T171500
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:1359ab83a9cef6bd0339b951@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270225T110000
+DTEND;TZID=Europe/Zurich:20270225T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:9c1792e250ba2c324be1d0d8@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270225T140000
+DTEND;TZID=Europe/Zurich:20270225T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:96354109dd0ed0a76dae74b0@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270225T163000
+DTEND;TZID=Europe/Zurich:20270225T173000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 13
+END:VEVENT
+BEGIN:VEVENT
+UID:88ec5c1bd25bbdc7c8e9630f@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270226T110000
+DTEND;TZID=Europe/Zurich:20270226T120000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 5
+END:VEVENT
+BEGIN:VEVENT
+UID:8414aab754e537f5ad7a320d@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270226T140000
+DTEND;TZID=Europe/Zurich:20270226T150000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 7
+END:VEVENT
+BEGIN:VEVENT
+UID:67cc1c387b6ec7dc9b0c3c1f@reservations-mouvement
+DTSTAMP:20261203T155813Z
+DTSTART;TZID=Europe/Zurich:20270226T163000
+DTEND;TZID=Europe/Zurich:20270226T173000
+SUMMARY:LKS
+LOCATION:Mouvement 3
+DESCRIPTION:Salle : Mouvement 3\nMotif : LKS\nConflit : \nFeuille source : 
+ 22.02.27\nLigne source : 13
+END:VEVENT
 END:VCALENDAR
